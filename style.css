@@ -578,8 +578,29 @@ body:has(#registration-form) .welcome-card a:hover {
         text-align: center;
     }
 }
+
 .site-logo {
-    width: 100px;
+    width: 110px;
     height: auto;
     object-fit: contain;
+
+    /* Rounded edges */
+    border-radius: 15px;
+
+    /* Nice shadow */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.25);
+
+    /* Smooth animation */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+    /* Keep the logo above nearby elements */
+    position: relative;
+    z-index: 1;
+}
+
+/* Hover effect */
+.site-logo:hover {
+    transform: scale(1.12);
+
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
