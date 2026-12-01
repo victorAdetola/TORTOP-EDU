@@ -613,11 +613,11 @@ body:has(#registration-form) .welcome-card a:hover {
     justify-content: center;
     align-items: center;
     width: 100%;
-}
-
 .password-container {
     position: relative;
     width: 100%;
+    display: flex;
+    align-items: center;
 }
 
 .password-container input {
@@ -628,14 +628,12 @@ body:has(#registration-form) .welcome-card a:hover {
 
 .toggle-password {
     position: absolute;
-    right: 12px;
+    right: 10px;
     top: 50%;
     transform: translateY(-50%);
-
-    border: none;
     background: transparent;
+    border: none;
     cursor: pointer;
     font-size: 18px;
-    padding: 5px;
     z-index: 2;
 }
