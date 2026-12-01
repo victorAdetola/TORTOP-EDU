@@ -608,3 +608,9 @@ body:has(#registration-form) .welcome-card a:hover {
     display: block;
     margin: 0 auto;
 }
+.logo-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
