@@ -578,3 +578,8 @@ body:has(#registration-form) .welcome-card a:hover {
         text-align: center;
     }
 }
+.site-logo {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+}
