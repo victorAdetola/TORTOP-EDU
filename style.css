@@ -604,3 +604,7 @@ body:has(#registration-form) .welcome-card a:hover {
 
     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
 }
+.site-logo {
+    display: block;
+    margin: 0 auto;
+}
