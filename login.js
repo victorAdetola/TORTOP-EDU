@@ -52,3 +52,19 @@ window.location.href = "dashboard.html";
         loginButton.textContent = "Log In";
     }
 });
+
+const togglePassword = document.querySelector(".toggle-password");
+
+togglePassword.addEventListener("click", function () {
+    const passwordInput = document.getElementById(
+        this.dataset.target
+    );
+
+    if (passwordInput.type === "password") {
+        passwordInput.type = "text";
+        this.textContent = "🙈";
+    } else {
+        passwordInput.type = "password";
+        this.textContent = "👁";
+    }
+});
