@@ -523,4 +523,3 @@ export const questions = [
         correctAnswer: "Newton's second law"
     }
 ];
-

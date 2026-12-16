@@ -22,6 +22,9 @@ body{
 .topbar p {
     margin-bottom: 0;
     color: #d8e4f6;
+    align-items: center;
+    justify-content: center;
+
 }
 .welcome {
     width: min(90%, 680px);
@@ -493,14 +496,24 @@ body:has(#registration-form) .welcome-card a:hover {
     display: inline-block;
     margin-top: 10px;
     padding: 13px 22px;
-    background: #2456c4;
-    color: white;
+    background: #0c52eb;
+    color: rgb(3, 3, 3);
     border-radius: 10px;
     text-decoration: none;
     font-weight: bold;
     transition: background 0.2s, transform 0.2s;
 }
-
+.dlogin {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 13px 22px;
+    background: #94abdd;
+    color: hsl(0, 0%, 100%);
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.2s, transform 0.2s;
+}
 .dashboard-link:hover {
     background: #173f9c;
     transform: translateY(-2px);
@@ -612,7 +625,7 @@ body:has(#registration-form) .welcome-card a:hover {
     display: flex;
     justify-content: center;
     align-items: center;
-    width: 100%;
+    width: 100%;}
 .password-container {
     position: relative;
     width: 100%;

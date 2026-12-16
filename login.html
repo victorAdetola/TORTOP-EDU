@@ -11,12 +11,9 @@
 </head>
 <body>
 
-    <header>
-        <div class="logo-container">
-    <img src="pic/web_logo.jpeg" alt="TORTOP EDU Logo" class="site-logo">
-</div>
-        <h1>TORTOP EXAMINATION ASSESSMENT</h1>
-        <p>Welcome back, student!</p>
+    <header class ="topbar">
+        <h1>T.E.A Portal</h1>
+        <p>Welcome back!, Empowering Learning Through Technology and Innovation</p>
     </header>
 
     <main class="welcome">
@@ -37,30 +34,21 @@
                 required
             >
 
-          <label for="password">Password</label>
-
-<div class="password-container">
-    <input
-        type="password"
-        id="password"
-        name="password"
-        placeholder="Enter your password"
-        autocomplete="current-password"
-        required
-    >
-
-    <button
-        type="button"
-        class="toggle-password"
-        data-target="password"
-    >👁</button>
-</div>
+            <label for="password">Password</label>
+            <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Enter your password"
+                autocomplete="current-password"
+                required
+            >
 
             <button type="submit" id="login-button">
                 Log In
             </button>
-           <p>
-    <a href="forgot-password.html">
+            <p>
+    <a href="#" id="forgot-password">
         Forgot Password?
     </a>
 </p>
@@ -69,12 +57,12 @@
 
         </form>
 
-        <p>
+        <p class ="dlogin">
             New student?
             <a href="register.html">Create an account</a>
         </p>
 
-        <p>
+        <p class = "dlogin">
             <a href="index.html">Back to Home</a>
         </p>
         

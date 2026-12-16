@@ -1,6 +1,6 @@
 
 import { questions } from "./question.js";
-import { auth, db } from "./app.js";
+import { auth, db } from "./APP.JS";
 
 import {
     addDoc,

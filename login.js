@@ -1,5 +1,5 @@
 
-import { auth } from "./app.js";
+import { auth } from "./APP.JS";
 import {
     signInWithEmailAndPassword
 } from "https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js";

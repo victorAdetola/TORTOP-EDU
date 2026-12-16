@@ -1,5 +1,5 @@
 
-import { auth, db } from "./app.js";
+import { auth, db } from "./APP.JS";
 
 import {
     onAuthStateChanged,
